@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Playlist</title>
+    <style>
+        :root {
+            --primary-color: #1DB954; /* Spotify Green */
+            --background-color: #43bfd2; /* Dark background */
+            --card-color: #aaf4aa; /* Slightly lighter card background */
+            --text-color: #FFFFFF;
+            --secondary-text-color: #B3B3B3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+
+        .playlist-container {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+            border-radius: 12px;
+            background-color: var(--card-color);
+            box-shadow: 0 4px 15px rgba(235, 173, 173, 0.5);
+        }
+
+        .song-item {
+            display: flex;
+            flex-direction: column;
+            padding: 15px 0;
+            border-bottom: 1px solid #282828;
+            transition: background-color 0.2s;
+        }
+
+        .song-item:last-child {
+            border-bottom: none;
+        }
+
+        .song-item:hover {
+            background-color: #e9c3c3;
+            border-radius: 4px;
+        }
+
+        .song-title {
+            font-size: 1.1em;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .song-player {
+            width: 100%;
+            /* Styling the native audio player controls */
+            filter: invert(1) hue-rotate(180deg); /* Makes controls visible on dark background and hints green */
+            margin-top: 10px;
+        }
+
+        /* Adjusting for better audio player visibility in dark theme */
+        audio::-webkit-media-controls-panel {
+            background-color: #333;
+            border-radius: 8px;
+        }
+
+        audio {
+            width: 100%;
+            outline: none;
+        }
+
+        /* Resetting the filter for a better look on modern browsers, especially if they support custom control styling */
+        .song-item audio {
+            filter: none;
+            accent-color: var(--primary-color); /* Changes the control accent color */
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            .playlist-container {
+                padding: 10px;
+            }
+            .song-item {
+                padding: 10px 0;
+            }
+        }
+        nav ul li{
+                 display: inline;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #333;
+            color: #bbb;
+            text-align: center;
+            padding: 20px 40px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+     <nav>
+                <ul>
+                    <li><a href="music.html" target="_blank">Home</a></li>
+                    <li><a href="latest.html" target="_blank">Top Downloads</a></li>
+                    <li><a href="#">Genres</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+    <div class="playlist-container">
+        <h1>🎧 Your Top Downloaded Songs 🎶</h1>
+
+        <div class="song-item">
+            <span class="song-title">A Pass - Wuuyo Live from A Pass Live In Concert 2025 KampalaUganda</span>
+            <audio controls class="song-player">
+                <source src="/music/A Pass - Wuuyo  Live from A Pass Live In Concert 2025  KampalaUganda_1753015953618.mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+        
+        <div class="song-item">
+            <span class="song-title">African Love</span>
+            <audio controls class="song-player">
+                <source src="/music/African Love_1752660035702.mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">Bayanni and Qing Madi - Namipa</span>
+            <audio controls class="song-player">
+                <source src="/music/Bayanni and Qing Madi - Namipa_1753015378680.mp3" type="audio/mpeg">
+               
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">BENSOUL X BIEN - EXTRA PRESSURE OFFICIAL MUSIC VIDEO</span>
+            <audio controls class="song-player">
+                <source src="/music/BENSOUL X BIEN - EXTRA PRESSURE OFFICIAL MUSIC VIDEO_1753610892389.mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">BERA ft. Patoranking - Fire to the Sun (Official Music Video)</span>
+            <audio controls class="song-player">
+                <source src="/music/BERA ft. Patoranking -  Fire to the Sun (Official Music Video)_1753001914823.mp3" type="audio/mpeg">
+             
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">Black Sherif - Kwaku the Traveller (Official Video)</span>
+            <audio controls class="song-player">
+                <source src="/music/Black Sherif - Kwaku the Traveller (Official Video)_1750699047608.m4a" type="audio/x-m4a"> 
+                
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">BNXN - For Days (Official Video)</span>
+            <audio controls class="song-player">
+                <source src="/music/BNXN - For Days (Official Video)_1753014254672.mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">BNXN fka Buju - PRAY (Official Video)</span>
+            <audio controls class="song-player">
+                <source src="/music/BNXN fka Buju - PRAY (Official Video)_1753014251132.mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+
+        <div class="song-item">
+            <span class="song-title">BoyPee, Hyce & Brown Joel - Ogechi Remix feat. Davido (Official Video)</span>
+            <audio controls class="song-player">
+                 <source src="/music/BoyPee, Hyce & Brown Joel - Ogechi Remix feat. Davido (Official Video)_1750686192097.m4a" type="audio/x-m4a"> 
+              
+            </audio>
+        </div>
+        
+        <div class="song-item">
+            <span class="song-title">jammy tosh - best of you</span>
+            <audio controls class="song-player">
+                <source src="/music/jammy tosh - best of you.....mp3" type="audio/mpeg">
+                
+            </audio>
+        </div>
+
+    </div>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ToshHub. All Rights Reserved. | Disclaimer: We host only legally distributed, royalty-free content.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JammyToshhub - Free Music Downloads</title>
+    <link rel="icon" type="image/jpg" href="c:\Users\Joshua\Desktop\josh2.jpg" >
+    <style>
+        /* --- Basic Reset and Typography --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- Header and Navigation --- */
+        header {
+            background-color: #1DB954; /* Spotify Green for a modern music feel */
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            letter-spacing: 1px;
+            float: left;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            float: right;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            font-size: 1.1em;
+            transition: opacity 0.2s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.8;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* --- Search Section --- */
+        #search-section {
+            padding: 50px 0;
+            text-align: center;
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        #search-section h1 {
+            font-size: 2.5em;
+            color: #1DB954;
+            margin-bottom: 10px;
+        }
+
+        #search-bar {
+            width: 80%;
+            max-width: 600px;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            font-size: 1.1em;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        #search-bar:focus {
+            border-color: #1DB954;
+        }
+
+        /* --- Music List Section --- */
+        #music-list-section {
+            padding: 40px 0;
+        }
+
+        #music-list-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1DB954;
+        }
+
+        .track-item {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            padding: 15px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .track-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .album-art {
+            width: 60px;
+            height: 60px;
+            background-color: #ccc;
+            border-radius: 5px;
+            margin-right: 15px;
+            /* Placeholder for album art image */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.8em;
+            color: #555;
+        }
+
+        .track-info {
+            flex-grow: 1;
+        }
+
+        .track-info h3 {
+            margin: 0 0 5px 0;
+            font-size: 1.2em;
+        }
+
+        .track-info p {
+            margin: 0;
+            color: #777;
+            font-size: 0.9em;
+        }
+
+        .download-btn {
+            background-color: #1DB954;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background-color: #168a3f;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #333;
+            color: #bbb;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container clearfix">
+            <div class="logo">JammyToshhub</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="latest.html" target="_blank">Top Downloads</a></li>
+                    <li><a href="#">Genres</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="search-section">
+        <div class="container">
+            <h1>Download Your Favorite Music for Free</h1>
+            <input type="text" id="search-bar" placeholder="Search for artists, songs, or albums...">
+        </div>
+    </section>
+
+    <section id="music-list-section">
+        <div class="container">
+            <h2>Recently Added Tracks</h2>
+            
+            <div class="track-item">
+                <div class="album-art">Art</div>
+                <div class="track-info">
+                    <h3>I need you</h3>
+                    <p>Jammy Tosh | 4:15 | Afrobeat</p>
+                </div>
+                <a href="/download/track123.mp3" class="download-btn">Download</a>
+            </div>
+
+            <div class="track-item">
+                <div class="album-art">Art</div>
+                <div class="track-info">
+                    <h3>Mountain Road (Instrumental)</h3>
+                    <p>Composer Alias | 3:40 | Rock</p>
+                </div>
+                <a href="/download/track456.mp3" class="download-btn">Download</a>
+            </div>
+
+            <div class="track-item">
+                <div class="album-art">Art</div>
+                <div class="track-info">
+                    <h3>Sunset Cruise</h3>
+                    <p>DJ Mix Master | 5:30 | Electronic</p>
+                </div>
+                <a href="/download/track789.mp3" class="download-btn">Download</a>
+            </div>
+            
+            </div>
+            
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ToshHub. All Rights Reserved. | Disclaimer: We host only legally distributed, royalty-free content.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
